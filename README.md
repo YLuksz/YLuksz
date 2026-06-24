@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Lucas Gunther
+# 👨🏻‍💻 Lucas Gunther
 
 **`Desenvolvedor FullStack`**
 
